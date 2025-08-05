@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Discord Verify</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #2c2f33;
+            color: #ffffff;
+            text-align: center;
+            margin-top: 100px;
+        }
+        h1 {
+            color: #7289da;
+        }
+        #verify-btn {
+            padding: 12px 25px;
+            background-color: #7289da;
+            border: none;
+            color: white;
+            font-size: 20px;
+            border-radius: 5px;
+            cursor: pointer;
+            margin-top: 30px;
+        }
+        #verified-text {
+            margin-top: 25px;
+            font-size: 22px;
+            color: #43b581;
+            display: none;
+        }
+    </style>
+</head>
+<body>
+    <h1>Discord Verify</h1>
+    <button id="verify-btn" onclick="verify()">Verify</button>
+    <div id="verified-text">✅ Verified!</div>
+
+    <script>
+        function verify() {
+            document.getElementById("verify-btn").style.display = "none";
+            document.getElementById("verified-text").style.display = "block";
+        }
+    </script>
+</body>
+</html>
